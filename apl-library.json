@@ -1,20 +1,20 @@
 {
-  "name": "solc_select",
-  "package": "solc-select",
-  "version": "1.0.0",
-  "title": "مكتبة solc_select — مكتبة solc_select للغة APL للغة APL",
-  "description": "مكتبة solc_select للغة APL. كلمات عربية للغة APL تلف حزمة solc_select.",
-  "entry": "solc_select_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "solc-select"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "solc_select"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-solc_select"
+ "name": "solc_select",
+ "package": "solc-select",
+ "version": "1.0.0",
+ "title": "مكتبة solc_select للغة APL",
+ "description": "مكتبة solc_select للغة APL. كلمات عربية للغة APL تلف حزمة solc_select.",
+ "entry": "solc_select_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "solc-select"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "solc_select"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-solc_select"
 }
